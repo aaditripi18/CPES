@@ -46,7 +46,8 @@ proceeds; empty until then.
   - **T1134.002 #1 (CreateProcessFromParent off lsass):** **"Access is denied"** — lsass is PPL on 26200.9711.
 - Pilot environment fixes recorded as setup amendments: frozen build **26200.9711** (feature update applied during
   setup), `--paravirtprovider minimal` (guest-hang fix), recorded session starts from **`vm3-ready-postupdate`**.
-- Revert to `vm3-ready-postupdate` before the recorded session: _pending (VM-side, before the real run)_.
+- Revert to `vm3-ready-postupdate` before the recorded session: the runbook's Phase D starts the session from this
+  snapshot ([VM3-RUNBOOK.md](VM3-RUNBOOK.md)); the notes below do not log the revert itself.
 
 ## Recorded session
 

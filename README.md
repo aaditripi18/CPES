@@ -132,7 +132,10 @@ The package itself (`cpes/`) has no I/O and no hidden defaults: mapping
 (`cpes.detection`, `cpes.scoring`), live scoring (`cpes.streaming`) and
 incident correlation (`cpes.correlation`). Component contracts: [docs/](docs).
 
-## Limitations
+## Scope, measured
+
+What each result covers, with the measurement behind it.
+
 
 - One lab endpoint and three VM sessions (two Windows 11, one Windows Server 2022), each a single machine; no multi-host or enterprise traffic.
 - The token signal was first tested on live data in the third VM session: with the token technique's run-time script download served from a pinned local copy, T1134.001 #1 reached SYSTEM and the token signal flagged it in **5/5** completed token runs. The other two Atomic token-test variants still cannot complete on an isolated, patched host (a failed `SeDebugPrivilege` duplication, PPL-protected `lsass`), so live token coverage is one completed technique on one host.
