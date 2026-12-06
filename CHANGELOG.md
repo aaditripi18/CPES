@@ -5,6 +5,15 @@ release may change signals, weights and report fields. Every evaluation and its
 expected outcome are pre-registered in [docs/design/](docs/design); results are
 generated into [docs/RESULTS.md](docs/RESULTS.md).
 
+## 1.0.0 — 2026-12-06
+
+- First stable release: the package (`cpes` 1.0.0) and the dashboard (1.0.0), with every evaluation through the third
+  VM session (VM3, W1–W6 supported). No signal, weight or result changed since 0.4.0.
+- `pyproject.toml` said 0.3.0 after the 0.4.0 entry below; both now say 1.0.0.
+- README: "Limitations" is now "Scope, measured" (same facts). Two docs had status lines written before later work:
+  the context-resolver design's step 4 (built later; V2 not supported) and the VM3 setup notes' snapshot revert.
+- CI: actions on Node 24 (checkout, setup-python and setup-node v7).
+
 ## 0.4.0 — 2026-10-30
 
 - **VM3 evaluation** (`vm3`, pre-registered in [docs/design/vm3-session.md](docs/design/vm3-session.md) with a pilot

@@ -88,4 +88,6 @@ Once signals read the resolved context (registry, pipe, remote-thread, image-loa
 6. Move labelling to provenance (Section 7) in the evaluation harness — enables signals to consume every channel without circularity.
 7. Re-run evaluation; **demonstrate generalisation on the unsignalled detonations** (needs the VM data).
 
-**Status:** the patentable substance (1–3) is built and tested. Steps 4, 6, 7 need the expansion VM session's data to be done honestly (calibrate the generic test, demonstrate generalisation); step 5 is integration. Nothing further is blocked on frozen-model approval.
+**Later (2026-12-06):** step 4 was built after this document (`cpes/detection/generic.py`, tested in `tests/detection/test_generic.py`). Its pre-registered held-out evaluation (V2) was **not supported** (6/13), so the generic test was not adopted into CPES; see the README and [docs/RESULTS.md](RESULTS.md). The status below is as written on 2026-09-06.
+
+**Status (2026-09-06):** the patentable substance (1–3) is built and tested. Steps 4, 6, 7 need the expansion VM session's data to be done honestly (calibrate the generic test, demonstrate generalisation); step 5 is integration. Nothing further is blocked on frozen-model approval.
